@@ -1,0 +1,10 @@
+{
+    "dataset": "random-mpi-sketch",
+    "checkpoint": "logs/Test/two_scale_stage2/checkpoints/2026_06_03-12_31_05_loss_0.01220182291064994.pt",
+    "num_samples": 995,
+    "num_pose_samples": 995,
+    "gt_source": "smpl",
+    "MPJPE CNN": 134.125415291918,
+    "Reconstruction Error CNN": 62.844021064252715,
+    "Shape Error (CNN)": 169.52959431251088
+}

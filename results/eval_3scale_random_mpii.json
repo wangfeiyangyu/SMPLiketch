@@ -1,0 +1,10 @@
+{
+    "dataset": "random-mpii",
+    "checkpoint": "140-112.pt",
+    "num_samples": 1481,
+    "num_pose_samples": 1481,
+    "gt_source": "smpl",
+    "MPJPE CNN": 107.77821311076937,
+    "Reconstruction Error CNN": 59.33894820330233,
+    "Shape Error (CNN)": 133.67328671317176
+}

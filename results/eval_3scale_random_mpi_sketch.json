@@ -1,0 +1,10 @@
+{
+    "dataset": "random-mpi-sketch",
+    "checkpoint": "140-112.pt",
+    "num_samples": 995,
+    "num_pose_samples": 995,
+    "gt_source": "smpl",
+    "MPJPE CNN": 125.09863963678255,
+    "Reconstruction Error CNN": 59.67229708523757,
+    "Shape Error (CNN)": 158.30758187040013
+}
